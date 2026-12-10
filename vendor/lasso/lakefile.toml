@@ -1,0 +1,17 @@
+name = "lasso_scc"
+version = "0.1.0"
+
+[[require]]
+name = "aesop"
+scope = "leanprover-community"
+git = "https://github.com/leanprover-community/aesop"
+rev = "66ff77cf0c4c898799e4b94d14db55f7a02d0c5a"
+
+[[require]]
+name = "batteries"
+scope = "leanprover-community"
+git = "https://github.com/leanprover-community/batteries"
+rev = "b4b25a3886a16daacaf6615c2eea7170a6e8f458"
+
+[[lean_lib]]
+name = "Lasso"

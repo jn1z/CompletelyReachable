@@ -380,7 +380,7 @@ theorem exists_completion (f : Q → Q) (E : Finset Q) (G : Adjacency Q)
     exact all _ r todo rfl
   intro n
   induction n using Nat.strong_induction_on with
-  | h n ih =>
+  | ind n ih =>
       intro r todo hn
       cases todo with
       | nil => exact ⟨r, .refl r []⟩
