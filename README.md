@@ -110,7 +110,6 @@ assumptions, and correspondence with the paper.
 | `scripts/check.sh` | Build and audit command |
 | `docs/FORMALIZATION.md` | Paper-to-Lean correspondence and proof boundary |
 | `docs/VERIFICATION.md` | Verification of this distribution |
-| `paper/` | Matching manuscript source and compiled PDF |
 
 The existing `CompleteReachability` namespace and public theorem names are
 preserved. In particular, `DraftV30` and `V30Run` remain module names for
